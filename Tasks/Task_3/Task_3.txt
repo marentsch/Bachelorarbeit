@@ -1,0 +1,63 @@
+Aufgabe: Entwicklung eines Kundenverwaltungs-Systems mit Next.js und MariaDB
+
+Entwickle eine Webseite zur Verwaltung von Kunden eines Unternehmens. 
+Die Webseite soll es ermöglichen, Kundendaten zentral zu erfassen, zu speichern, anzuzeigen, zu bearbeiten und zu löschen. 
+Zusätzlich sollen Kunden anhand verschiedener Kriterien gesucht und gefiltert werden können. 
+Ein Dashboard soll Statistiken über den aktuellen Kundenbestand darstellen.
+
+Funktionale Anforderungen:
+
+Startseite / Dashboard:
+1. Die Startseite muss ein Dashboard sein.
+2. Es muss eine Navigationsleiste mit den Bereichen Dashboard und Kunden geben.
+3. Das Dashboard muss Statistiken zu den Kundendaten anzeigen.
+4. Die Kundenseite muss eine Kundenübersicht aller gespeicherten Kunden anzeigen.
+5. Die Kundenübersicht muss einen Button für ein Formular zum Anlegen neuer Kunden haben.
+6. In der Kundenübersicht müssen neue Kunden angelegt werden können.
+7. Die Kundenübersicht muss für jeden Kunden eine Detailansicht für die vollständigen Kundendaten haben.
+8. In der Detailansicht muss der Kunde bearbeitet und gelöscht werden können.
+9. Nach Änderungen müssen die aktualisierten Daten angezeigt werden.
+10. Kunden müssen anhand ihrer Daten gesucht und nach dem Status gefiltert werden können.
+11. Bei erfolgreichen und fehlerhaften Eingaben müssen aussagekräftige Meldungen angezeigt werden.
+
+Kundendaten / Datenbank:
+- Es muss eine MariaDB-Datenbank mit dem Namen „kundenverwaltung“ erstellt werden.
+- Die Datenbank muss eine Tabelle mit dem Namen „kunden“ enthalten.
+- Die Felder Vorname, Nachname und E-Mail-Adresse müssen Pflichtfelder sein.
+- Die E-Mail-Adresse muss eindeutig sein.
+
+Für jeden Kunden müssen folgende Informationen gespeichert werden:
+- Eindeutige ID
+- Vorname
+- Nachname
+- E-Mail-Adresse
+- Telefonnummer
+- Straße und Hausnummer
+- Postleitzahl
+- Stadt
+- Unternehmen (Optional)
+- Kundenstatus (Aktiv oder Inaktiv)
+- Erstellungsdatum
+- Datum der letzten Aktualisierung
+
+Nicht-funktionale Anforderungen:
+1. Die Webseite muss responsiv sein und auf Desktop- und Mobilgeräten korrekt dargestellt werden.
+2. Das Design muss modern und übersichtlich gestaltet sein.
+3. Die Anwendung muss den Anforderungen von Next.js und React entsprechen.
+4. Der Code muss ohne Fehler kompilierbar sein.
+
+Technische Anforderungen:
+- Es muss Next.js mit dem App Router verwendet werden.
+- Es muss TypeScript als Programmiersprache verwendet werden.
+- Es muss React für die Komponentenentwicklung verwendet werden.
+- Es muss Tailwind CSS oder reguläres CSS für die Gestaltung verwendet werden.
+- Es muss MariaDB als relationale Datenbank verwendet werden.
+- Es muss "mysql2" für die Verbindung zur Datenbank verwendet werden.
+- Es muss npm als Paketmanager verwendet werden.
+- Die Anwendung muss lokal ausführbar sein.
+
+Bereitstellung und Ausgabe:
+- Es muss der SQL-Code zur Erstellung der MariaDB-Datenbank und der benötigten Tabellen bereitgestellt werden.
+- Es muss der Inhalt für eine ".env.example"-Datei mit allen benötigten Umgebungsvariablen bereitgestellt werden.
+- Das vollständige Projektverzeichnis und der Quellcode für alle benötigten Dateien müssen bereitgestellt werden.
+- Der Quellcode muss mit "npx create-next-app@latest", "npm install mysql2" und "npm run dev" ausführbar sein.

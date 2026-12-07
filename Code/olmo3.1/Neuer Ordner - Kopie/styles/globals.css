@@ -1,0 +1,19 @@
+/* Optional: Globale Stile */
+:root {
+  --primary: #1976D2;
+  --secondary: #F5C6D1;
+  --bg: #f8fafc;
+  --text: #1d1d1d;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
